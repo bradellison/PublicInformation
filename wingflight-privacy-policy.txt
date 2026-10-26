@@ -1,39 +1,112 @@
-Privacy Policy for Wingflight
+# Privacy Policy for Wingflight
 
-At Wingflight, we are committed to protecting the privacy of our users. This Privacy Policy explains how we collect, use, and disclose information about users of our app, and complies with the General Data Protection Regulation (GDPR).
+*Effective date: 26 October 2026*
 
-Information We Collect
-When you use Wingflight, you can add your first name or a nickname to your profile. This information is considered personal data under the GDPR. We do not collect any other personal information about you. We do not collect any sensitive information, such as your email address, phone number, or location.
+Wingflight ("the app") is made by Brad Ellison, who is responsible for the personal data described here. This policy
+explains what information the app uses, why, and your choices. Questions: **support@wingflightapp.com**.
 
-Legal Basis for Processing Personal Data
-We collect and process your personal data with your consent, which you provide by accepting this Privacy Policy and agreeing to the processing of your personal data. You have the right to withdraw your consent at any time.
+## What we collect
 
-Purposes of Processing Personal Data
-We collect your personal data to personalize your experience with Wingflight. We only collect your name for the game display, and you are welcome to use an alias.  We may also use your information to improve the app and to provide customer support. We do not share your information with third parties.
+**Names you type in.** You can enter player names or nicknames to label boards and score history. They are stored on
+your device. In an online game, your name (with a random number added) is also sent to our game server so the other
+players' phones can tell whose move it was. A nickname works just as well.
 
-Recipients of Personal Data
-We do not share your personal data with any third parties.
+**Online game data.** When you play online with a game code, the app sends the shared birdfeeder state (dice faces and
+positions, whether the nectar expansion is on) and a timestamp to Google Firebase Cloud Firestore. Games more than a
+day old are deleted automatically, normally within a day or two of the last move.
 
-Retention Period for Personal Data
-Your personal data will be retained for a maximum of 3 days. 
+**Anonymous sign-in.** For online play, the app signs in to Firebase with an anonymous ID. It isn't linked to your
+name, email or Google account.
 
-Data Subject Rights
-Under the GDPR, you have the right to access, rectify, and erase your personal data. You also have the right to restrict or object to our processing of your personal data, as well as the right to data portability. You can exercise these rights by contacting us at brad.ellison@live.com.
+**Usage analytics.** We use Google Analytics for Firebase to understand how the app is used. It collects information
+such as app opens, session length, screens viewed, app version, device type, country, how you found the app (for
+example a store listing or a shared link), and in-app purchase events. From version 1.4.0 it also records game events:
+when a game starts and ends, how long it took, whether it was online, the board, goal-board side and expansions used, the number of
+players, and the final score breakdown (birds, bonus cards, round goals, eggs, cached food, tucked cards, nectar, Duet
+map). From version 1.5.0 it records the same kind of events when you score a game played on a real board: the number
+of players, the goal-board side and expansions used, how long scoring took and how many entries were changed. It also
+records whether the Premium screen
+was shown, whether a purchase was started or completed, whether a score card was shared, and when the stats screen is opened (with whether you have Premium and which filter is on). **These events never
+include player names.**
 
-Information Security
-We take reasonable measures to protect the security of your information. However, no security measures are perfect or impenetrable, and we cannot guarantee the security of your information.
+**Crash reports.** We use Firebase Crashlytics to receive crash and error reports: device model, operating system
+version, app version, the error and what led to it.
 
-Complaints
-If you have any concerns about how we process your personal data, you have the right to lodge a complaint with a supervisory authority.
+**Advertising.** The free version shows an occasional ad through Unity LevelPlay (ironSource) and Unity Ads. To show
+and measure ads, these networks receive your device's advertising ID, IP address and device information. From version
+1.4.0 the app asks them to show **non-personalised ads only** and not to sell or share your personal information.
+Premium users don't see ads. You can reset or delete your advertising ID in your Android settings.
 
-Transfer of Personal Data Outside the EU/EEA
-We do not transfer your personal data to countries outside the EU/EEA.
+**Purchases.** Purchases are handled by Google Play. We never see your payment details. The app checks your purchase
+with Google Play to unlock Premium.
 
-Changes to this Privacy Policy
-We may update this Privacy Policy from time to time. If we make any material changes to this Privacy Policy, we will notify you by email or by posting a notice on the app.
+**Stored only on your device:** your score history, settings and Premium status.
 
-Contact Us
-If you have any questions about this Privacy Policy or our privacy practices, you can contact us at brad.ellison@live.com.
+## How we use it, and why we're allowed to
 
-Effective Date
-This Privacy Policy is effective as of 26/03/2023.
+| Use | Legal basis (GDPR / UK GDPR) |
+|---|---|
+| Running online games and unlocking Premium | Providing the app you asked for |
+| Fixing crashes and understanding which features are used, so we can improve the app | Our legitimate interest in a working, improving app |
+| Showing non-personalised ads in the free version | Our legitimate interest in funding the free version |
+
+We may publish **aggregated, anonymous** statistics (for example "the average winning score across all games") on
+social media. These never identify a player or a device.
+
+## Who we share it with
+
+We don't sell your data. It is processed for us by these service providers:
+
+- **Google** (Firebase Analytics, Crashlytics, Cloud Firestore, Authentication; Google Play):
+  https://policies.google.com/privacy
+- **Unity Technologies** (LevelPlay / ironSource, Unity Ads): https://unity.com/legal/privacy-policy
+
+These providers may process data outside your country, including in the United States, under their own safeguards for
+international transfers.
+
+## How long we keep it
+
+- Online game data: normally a day or two.
+- Analytics: for the period set in our Google Analytics settings, no more than 14 months.
+- Crash reports: up to 90 days.
+- Data on your device: until you uninstall the app or clear its data.
+
+## Your rights
+
+Depending on where you live (for example under the GDPR or UK GDPR), you can ask to access, correct or delete your
+data, or object to how it's processed. Most of what we hold isn't linked to you personally, but email
+**support@wingflightapp.com** and we'll help. You can also complain to your data protection authority (in the UK, the
+Information Commissioner's Office).
+
+## Deleting your data
+
+To delete your Wingflight data:
+
+1. **Data on your phone** (score history, player names, settings): uninstall Wingflight, or go to Android
+   Settings → Apps → Wingflight → Storage → Clear data. This deletes it straight away; we never had a copy.
+2. **Anything else:** email **support@wingflightapp.com** with the subject "Delete my Wingflight data". If you've played
+   online, include the player name you used. We'll reply within 30 days and confirm what was deleted.
+
+What happens to each kind of data:
+
+- **Online game data** (your player name in online games, dice state): already deleted automatically, normally within
+  a day or two. We'll delete anything left on request.
+- **Analytics and crash reports:** these aren't linked to your name or email, so we can't look them up from an email
+  request. They're deleted automatically: crash reports within 90 days, analytics within 14 months.
+- **Advertising data** held by Unity (LevelPlay, Unity Ads): reset or delete your advertising ID in Android settings,
+  and see https://unity.com/legal/privacy-policy to ask Unity directly.
+- **Purchases:** Google Play keeps its record of your purchase under Google's own policy. We don't hold one.
+
+## Children
+
+Wingflight is a companion for a board game rated for ages 10 and up. It isn't directed at children under 13, and we
+don't knowingly collect their personal data.
+
+## Security
+
+Data sent by the app travels over encrypted connections (HTTPS). No system is perfectly secure, but we use reputable
+providers and keep what we collect to a minimum.
+
+## Changes
+
+We'll post any changes on this page and update the effective date.
